@@ -1,0 +1,55 @@
+# Firmware images (copyrighted Amazon content, too large for git)
+firmware/
+
+# Cloned upstream repos (re-cloneable)
+repos/
+
+# Third-party tools (separate repos)
+kfx-dedrm/
+SpiderCat/
+
+# Credentials, serial numbers, DRM keys
+secrets/
+
+# CVE pattern skill (not project-specific)
+cve-pattern-review.zip
+
+# KPM packages (third-party binaries)
+kpm-packages/*.kpkg
+
+# Generated outputs (reproducible from tools)
+exploits/vera/update_custom.bin
+
+# Private keys
+exploits/vera/fc04_keys/privkey.pem
+
+# Compiled ARM32 binaries (reproducible from .c source)
+exploits/vera/hooks/*.so
+exploits/vera/hooks/got_hwwatch
+exploits/vera/hooks/got_hwwatch_stripped
+exploits/vera/hooks/got_monitor
+exploits/vera/hooks/got_monitor_stripped
+
+# Original Véra jailbreak binary blob
+exploits/vera/jb.so
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor/OS
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+# Failed CVE exploit attempts (kept locally, not in repo)
+exploits/freetype-shz/
+exploits/freetype-gvar/
+exploits/libpng-neon/
+exploits/libpng-uaf/
+exploits/libxml2-cve/
+exploits/gdkpixbuf-gif/
+exploits/jpegxr/
+exploits/libmobi-0day/
+exploits/test-ebooks/

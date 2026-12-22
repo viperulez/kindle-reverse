@@ -1,0 +1,885 @@
+=== WebReader Ghidra Analysis ===
+Binary: firmware/PW2026-5.20.3/extracted/webreader
+Format: Executable and Linking Format (ELF)
+Language: ARM:LE:32:v7
+Image base: 00010000
+
+=== GOT ENTRIES (JUMP_SLOT) ===
+  0x00079aec  _ZTVN10__cxxabiv121__vmi_class_type_infoE
+  0x00079b18  _ZTVN10__cxxabiv117__class_type_infoE
+  0x00079b44  _ZTVN10__cxxabiv120__si_class_type_infoE
+  0x0007a00c  g_mutex_lock
+  0x0007a010  gtk_main_iteration
+  0x0007a014  WTFReportBacktrace
+  0x0007a018  _ZN7WebCore13WidthIterator7advanceEiPNS_11GlyphBufferE
+  0x0007a01c  jpeg_destroy_compress
+  0x0007a020  g_file_test
+  0x0007a024  soup_address_new
+  0x0007a028  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE13_S_copy_charsEPcPKcS7_
+  0x0007a02c  jxrc_alpha_offset
+  0x0007a030  g_markup_parse_context_free
+  0x0007a034  g_ascii_strncasecmp
+  0x0007a038  _ZNSt14basic_ifstreamIcSt11char_traitsIcEED1Ev
+  0x0007a03c  fwrite
+  0x0007a040  png_create_write_struct
+  0x0007a044  _ZSt24__throw_out_of_range_fmtPKcz
+  0x0007a048  _ZSt19__throw_logic_errorPKc
+  0x0007a04c  _ZN8Mobi8SDK13LoggerFactory16setLoggerFactoryEPNS_14ILoggerFactoryE
+  0x0007a050  gtk_window_resize
+  0x0007a054  __cxa_begin_catch
+  0x0007a058  cairo_image_surface_get_width
+  0x0007a05c  cairo_ft_scaled_font_unlock_face
+  0x0007a060  soup_server_run_async
+  0x0007a064  gtk_widget_set_uposition
+  0x0007a068  webkit_set_image_frame_can_allocate_more_memory_func
+  0x0007a06c  g_option_context_new
+  0x0007a070  g_hash_table_destroy
+  0x0007a074  LipcSetIntProperty
+  0x0007a078  g_print
+  0x0007a07c  _ZSt17__throw_bad_allocv
+  0x0007a080  _ZN7WebCore4Font22isCJKIdeographOrSymbolEi
+  0x0007a084  __isoc99_sscanf
+  0x0007a088  _ZNK7WebCore13InlineTextBox23getEmphasisMarkPositionEPNS_11RenderStyleERNS_20TextEmphasisPositionE
+  0x0007a08c  pango_font_description_from_string
+  0x0007a090  cJSON_CreateObject
+  0x0007a094  png_destroy_write_struct
+  0x0007a098  _ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7compareERKS4_
+  0x0007a09c  g_type_check_instance_cast
+  0x0007a0a0  win_mgr_utils_free_name
+  0x0007a0a4  g_key_file_free
+  0x0007a0a8  fprintf
+  0x0007a0ac  g_string_free
+  0x0007a0b0  JSStringCreateWithUTF8CString
+  0x0007a0b4  jpeg_write_scanlines
+  0x0007a0b8  nice
+  0x0007a0bc  _ZNK7WebCore4Node11isBlockFlowEv
+  0x0007a0c0  _ZN7WebCore12RenderObject16scheduleRelayoutEv
+  0x0007a0c4  win_mgr_utils_add_flash_on_hide
+  0x0007a0c8  soup_message_headers_foreach
+  0x0007a0cc  win_mgr_utils_add_id
+  0x0007a0d0  webkit_web_view_set_lineHeight_level
+  0x0007a0d4  cJSON_Parse
+  0x0007a0d8  cJSON_Parse_File
+  0x0007a0dc  jxr_destroy_container
+  0x0007a0e0  _ZNSi5tellgEv
+  0x0007a0e4  _ZNK7WebCore11RenderStyle12borderBeforeEv
+  0x0007a0e8  gdk_pixbuf_get_n_channels
+  0x0007a0ec  gtk_widget_destroy
+  0x0007a0f0  g_timer_new
+  0x0007a0f4  __aeabi_idivmod
+  0x0007a0f8  gdk_pixbuf_new_from_stream
+  0x0007a0fc  cJSON_GetObjectItem
+  0x0007a100  g_malloc0
+  0x0007a104  webkit_web_view_set_page_height
+  0x0007a108  gtk_window_fullscreen
+  0x0007a10c  soup_message_get_uri
+  0x0007a110  soup_message_headers_replace
+  0x0007a114  cairo_transform
+  0x0007a118  _ZNK7WebCore12RenderObject22firstLineStyleSlowCaseEv
+  0x0007a11c  sleep
+  0x0007a120  _ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4findERKS4_j
+  0x0007a124  g_strdup_printf
+  0x0007a128  log
+  0x0007a12c  _ZNK7WebCore4Font21glyphDataForCharacterEibNS_15FontDataVariantE
+  0x0007a130  png_get_io_ptr
+  0x0007a134  _ZN3WTF6String6appendEPKDsj
+  0x0007a138  _ZN7WebCore4Font16isCJKPunctuationEi
+  0x0007a13c  _ZNK7WebCore9RenderBox11clientWidthEv
+  0x0007a140  g_stpcpy
+  0x0007a144  webkit_dom_node_remove_child
+  0x0007a148  gtk_widget_set_name
+  0x0007a14c  g_mutex_unlock
+  0x0007a150  _Z19convertToUTF8StringRKN3WTF6StringE
+  0x0007a154  cJSON_GetArrayItem
+  0x0007a158  _ZN7WebCore12RenderObject23getTextDecorationColorsEiRNS_5ColorES2_S2_b
+  0x0007a15c  soup_message_new
+  0x0007a160  gdk_draw_rgb_32_image
+  0x0007a164  _ZNK7WebCore12RenderObject9containerEPNS_20RenderBoxModelObjectEPb
+  0x0007a168  g_intern_static_string
+  0x0007a16c  _ZNK7WebCore16FontFallbackList10fontDataAtEPKNS_4FontEj
+  0x0007a170  _ZNK7WebCore12NamedNodeMap12getNamedItemERKN3WTF6StringE
+  0x0007a174  jxrc_image_height
+  0x0007a178  g_snprintf
+  0x0007a17c  _ZNK7WebCore4Node9renderBoxEv
+  0x0007a180  g_option_context_free
+  0x0007a184  _ZNK7WebCore10RenderView9viewWidthEv
+  0x0007a188  fclose
+  0x0007a18c  _ZNK7WebCore8Document4viewEv
+  0x0007a190  webkit_dom_document_create_range
+  0x0007a194  cairo_translate
+  0x0007a198  gdk_draw_rectangle
+  0x0007a19c  _ZNK7WebCore11RenderStyle16textEmphasisMarkEv
+  0x0007a1a0  g_signal_connect_data
+  0x0007a1a4  _ZN3WTF16fastZeroedMallocEj
+  0x0007a1a8  LZ4_compress
+  0x0007a1ac  gtk_main
+  0x0007a1b0  gtk_window_set_title
+  0x0007a1b4  _ZNK7WebCore13InlineTextBox7textPosEv
+  0x0007a1b8  soup_message_set_uri
+  0x0007a1bc  jpeg_destroy_decompress
+  0x0007a1c0  g_match_info_free
+  0x0007a1c4  _ZNK7WebCore11RenderStyle22textEmphasisMarkStringEv
+  0x0007a1c8  g_free
+  0x0007a1cc  _ZN7WebCore10FloatPointC1ERKNS_8IntPointE
+  0x0007a1d0  webkit_dom_document_get_body
+  0x0007a1d4  _ZNK7WebCore4Node19traverseNextSiblingEPKS0_
+  0x0007a1d8  _ZN6WebKit4coreEP14_WebKitWebView
+  0x0007a1dc  gdk_pixbuf_get_width
+  0x0007a1e0  _ZN3WTF5equalEPKNS_10StringImplEPKc
+  0x0007a1e4  jxrc_alpha_band_presence
+  0x0007a1e8  jpeg_finish_compress
+  0x0007a1ec  g_option_context_parse
+  0x0007a1f0  _ZN7WebCore8Settings17isFixedLayoutModeEv
+  0x0007a1f4  sqrt
+  0x0007a1f8  _ZN7WebCore15GraphicsContext6setCTMERKNS_15AffineTransformE
+  0x0007a1fc  strncmp
+  0x0007a200  webkit_web_view_get_main_frame
+  0x0007a204  uloc_getScript_65
+  0x0007a208  _ZN3WTFplERKNS_6StringES2_
+  0x0007a20c  g_markup_parse_context_new
+  0x0007a210  gdk_window_invalidate_rect
+  0x0007a214  soup_uri_free
+  0x0007a218  soup_server_unpause_message
+  0x0007a21c  _ZN3WTF8fastFreeEPv
+  0x0007a220  win_mgr_utils_new_application_name
+  0x0007a224  soup_socket_get_fd
+  0x0007a228  _ZN7WebCore11HyphenationD1Ev
+  0x0007a22c  g_list_prepend
+  0x0007a230  webkit_web_frame_find_frame
+  0x0007a234  webkit_web_view_get_zoom_level
+  0x0007a238  _ZN7WebCore23WebKitExtensionRegistry8InstanceEv
+  0x0007a23c  gdk_pixbuf_loader_set_size
+  0x0007a240  jxr_set_block_output
+  0x0007a244  __stack_chk_fail
+  0x0007a248  g_hash_table_new_full
+  0x0007a24c  _ZNK7WebCore4Node14isDescendantOfEPKS0_
+  0x0007a250  g_match_info_fetch
+  0x0007a254  strtoul
+  0x0007a258  chown
+  0x0007a25c  _ZNK7WebCore12RenderInline16linesBoundingBoxEv
+  0x0007a260  _ZNSiD2Ev
+  0x0007a264  _ZStlsIcSt11char_traitsIcESaIcEERSt13basic_ostreamIT_T0_ES7_RKNSt7__cxx1112basic_stringIS4_S5_T1_EE
+  0x0007a268  png_set_invert_mono
+  0x0007a26c  LZ4_decompress_fast
+  0x0007a270  pango_ot_info_get
+  0x0007a274  g_get_monotonic_time
+  0x0007a278  _ZN7WebCore11HyphenationC1EPKcS2_
+  0x0007a27c  cairo_matrix_rotate
+  0x0007a280  _ZNK7WebCore12RenderObject15localToAbsoluteERKNS_10FloatPointEbb
+  0x0007a284  _ZN7WebCore4Font14isCJKIdeographEi
+  0x0007a288  _ZNSolsEi
+  0x0007a28c  _ZNK7WebCore4Font27selectionRectForComplexTextERKNS_7TextRunERKNS_10FloatPointEiii
+  0x0007a290  g_source_remove
+  0x0007a294  _ZNK7WebCore4Node16traverseNextNodeEPKS0_
+  0x0007a298  g_match_info_matches
+  0x0007a29c  _ZNK7WebCore9RenderBox12clientHeightEv
+  0x0007a2a0  webkit_web_view_get_contents_height
+  0x0007a2a4  g_match_info_next
+  0x0007a2a8  verify_token
+  0x0007a2ac  g_key_file_get_string
+  0x0007a2b0  jpeg_read_scanlines
+  0x0007a2b4  gtk_main_quit
+  0x0007a2b8  cJSON_Delete
+  0x0007a2bc  webkit_web_view_get_dom_document
+  0x0007a2c0  pow
+  0x0007a2c4  cJSON_CreateNumber
+  0x0007a2c8  gtk_widget_set_events
+  0x0007a2cc  webkit_dom_xpath_result_get_single_node_value
+  0x0007a2d0  g_key_file_get_integer
+  0x0007a2d4  _ZNK7WebCore7Element17firstElementChildEv
+  0x0007a2d8  cairo_ft_scaled_font_lock_face
+  0x0007a2dc  _ZNSt9basic_iosIcSt11char_traitsIcEE4initEPSt15basic_streambufIcS1_E
+  0x0007a2e0  g_string_new
+  0x0007a2e4  JSObjectSetProperty
+  0x0007a2e8  _ZNK7WebCore4Font18emphasisMarkHeightERKN3WTF12AtomicStringE
+  0x0007a2ec  gdk_region_offset
+  0x0007a2f0  _ZNK3WTF6String15stripWhiteSpaceEv
+  0x0007a2f4  _ZN7WebCore13WidthIterator21normalizeVoicingMarksEi
+  0x0007a2f8  _ZNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEED1Ev
+  0x0007a2fc  g_str_has_suffix
+  0x0007a300  g_hash_table_iter_init
+  0x0007a304  JSStringRelease
+  0x0007a308  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7reserveEj
+  0x0007a30c  g_option_context_add_main_entries
+  0x0007a310  _ZNKSt7__cxx1115basic_stringbufIcSt11char_traitsIcESaIcEE3strEv
+  0x0007a314  webkit_web_view_new
+  0x0007a318  __gmon_start__
+  0x0007a31c  jxr_read_image_container_stream
+  0x0007a320  webkit_dom_node_get_first_child
+  0x0007a324  strchr
+  0x0007a328  LipcSubscribeExt
+  0x0007a32c  _ZNK7WebCore4Font5widthERKNS_7TextRunEPN3WTF7HashSetIPKNS_14SimpleFontDataENS4_7PtrHashIS8_EENS4_10HashTraitsIS8_EEEEPNS_13GlyphOverflowEii
+  0x0007a330  g_hash_table_iter_remove
+  0x0007a334  g_list_find_custom
+  0x0007a338  g_memory_input_stream_new_from_data
+  0x0007a33c  g_error_free
+  0x0007a340  _ZN3WTF6String8truncateEj
+  0x0007a344  _ZN6icu_656Locale14createFromNameEPKc
+  0x0007a348  webkit_dom_node_get_parent_node
+  0x0007a34c  webkit_dom_node_append_child
+  0x0007a350  gdk_region_rectangle
+  0x0007a354  webkit_web_resource_get_uri
+  0x0007a358  g_basename
+  0x0007a35c  cairo_image_surface_get_data
+  0x0007a360  webkit_web_view_get_settings
+  0x0007a364  g_spawn_command_line_sync
+  0x0007a368  _ZNK7WebCore7Element12getAttributeERKNS_13QualifiedNameE
+  0x0007a36c  g_str_equal
+  0x0007a370  _ZN7WebCore4Node16styleForRendererEv
+  0x0007a374  gdk_pixbuf_loader_write
+  0x0007a378  soup_message_headers_get_one
+  0x0007a37c  gdk_region_union_with_rect
+  0x0007a380  _ZSt28__throw_bad_array_new_lengthv
+  0x0007a384  g_source_remove_by_user_data
+  0x0007a388  g_string_append_printf
+  0x0007a38c  uloc_addLikelySubtags_65
+  0x0007a390  win_mgr_utils_set_sensitive_mode
+  0x0007a394  _ZN7WebCore8Settings20setJavaScriptEnabledEb
+  0x0007a398  JSValueMakeUndefined
+  0x0007a39c  _ZN6icu_656LocaleD1Ev
+  0x0007a3a0  _ZSt18_Rb_tree_decrementPSt18_Rb_tree_node_base
+  0x0007a3a4  vsnprintf
+  0x0007a3a8  pango_font_map_get_type
+  0x0007a3ac  _ZN7WebCore11RenderLayer17updateZOrderListsEv
+  0x0007a3b0  g_regex_match_simple
+  0x0007a3b4  u_hasBinaryProperty_65
+  0x0007a3b8  setuid
+  0x0007a3bc  _ZN7WebCore15GraphicsContext8drawLineERKNS_10FloatPointES3_
+  0x0007a3c0  webkit_dom_element_get_scroll_height
+  0x0007a3c4  webkit_set_cache_property
+  0x0007a3c8  _ZNK7WebCore9InlineBox13logicalHeightEv
+  0x0007a3cc  webkit_set_live_image_resource_should_prune_func
+  0x0007a3d0  u_init_65
+  0x0007a3d4  setenv
+  0x0007a3d8  webkit_dom_range_create_contextual_fragment
+  0x0007a3dc  g_strrstr_len
+  0x0007a3e0  gtk_window_set_keep_below
+  0x0007a3e4  _ZNSo9_M_insertImEERSoT_
+  0x0007a3e8  jxr_read_image_bitstream_stream
+  0x0007a3ec  soup_status_get_phrase
+  0x0007a3f0  soup_message_body_append
+  0x0007a3f4  _ZNK7WebCore8Document14getElementByIdERKN3WTF12AtomicStringE
+  0x0007a3f8  g_ptr_array_add
+  0x0007a3fc  LipcGetIntParam
+  0x0007a400  g_mutex_trylock
+  0x0007a404  gtk_offscreen_window_new
+  0x0007a408  webkit_dom_document_create_ns_resolver
+  0x0007a40c  __aeabi_uidiv
+  0x0007a410  g_return_if_fail_warning
+  0x0007a414  soup_address_resolve_sync
+  0x0007a418  _ZNK7WebCore9RenderBox18flipForWritingModeERNS_7IntRectE
+  0x0007a41c  free
+  0x0007a420  roundf
+  0x0007a424  _ZdlPv
+  0x0007a428  soup_server_new
+  0x0007a42c  jpeg_start_decompress
+  0x0007a430  _ZN7WebCore4Node11setLocationERKNS_8IntPointE
+  0x0007a434  jxrc_image_offset
+  0x0007a438  _ZNK7WebCore11RenderLayer20intersectsDamageRectERKNS_7IntRectES3_PKS0_
+  0x0007a43c  _ZN3WTF6StringC1EPKc
+  0x0007a440  g_list_free
+  0x0007a444  png_set_write_fn
+  0x0007a448  _ZNK7WebCore8Document4bodyEv
+  0x0007a44c  memcpy
+  0x0007a450  gdk_pixbuf_get_pixels
+  0x0007a454  g_strstr_len
+  0x0007a458  memmove
+  0x0007a45c  g_strsplit
+  0x0007a460  png_write_image
+  0x0007a464  _ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_PKc
+  0x0007a468  _ZN3WTF10fastMallocEj
+  0x0007a46c  strncpy
+  0x0007a470  g_object_set_data
+  0x0007a474  _ZN3WTF6String6appendERKS0_
+  0x0007a478  g_regex_new
+  0x0007a47c  g_idle_add_full
+  0x0007a480  _ZNK7WebCore11RenderStyle11borderAfterEv
+  0x0007a484  gdk_pixbuf_save_to_buffer
+  0x0007a488  g_hash_table_replace
+  0x0007a48c  syslog
+  0x0007a490  openlog
+  0x0007a494  g_mkdir_with_parents
+  0x0007a498  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE13_S_copy_charsEPcS5_S5_
+  0x0007a49c  g_list_reverse
+  0x0007a4a0  _Znwj
+  0x0007a4a4  _ZN7WebCore26CSSMutableStyleDeclaration11setPropertyEiRKN3WTF6StringEbb
+  0x0007a4a8  g_ptr_array_free
+  0x0007a4ac  __gxx_personality_v0
+  0x0007a4b0  gdk_draw_gray_image
+  0x0007a4b4  webkit_network_request_new
+  0x0007a4b8  LZ4_decompress_safe
+  0x0007a4bc  gdk_pixbuf_get_rowstride
+  0x0007a4c0  webkit_web_view_render_to_cairo_surface_full
+  0x0007a4c4  webkit_disable_all_cache
+  0x0007a4c8  _ZN7WebCore12RenderObject23absoluteBoundingBoxRectEb
+  0x0007a4cc  _ZSt20__throw_length_errorPKc
+  0x0007a4d0  _ZNK7WebCore4Font8codePathERKNS_7TextRunE
+  0x0007a4d4  g_timer_elapsed
+  0x0007a4d8  g_strdup_vprintf
+  0x0007a4dc  lab126_daemon_cleansingleton
+  0x0007a4e0  _ZNK7WebCore5Frame8settingsEv
+  0x0007a4e4  g_list_nth_data
+  0x0007a4e8  webkit_network_request_get_message
+  0x0007a4ec  g_list_last
+  0x0007a4f0  g_key_file_get_boolean
+  0x0007a4f4  g_string_chunk_insert_len
+  0x0007a4f8  _ZNSt14basic_ifstreamIcSt11char_traitsIcEE5closeEv
+  0x0007a4fc  g_string_append
+  0x0007a500  g_object_get
+  0x0007a504  webkit_web_view_get_dom_html
+  0x0007a508  _ZNSdD2Ev
+  0x0007a50c  png_error
+  0x0007a510  uloc_getLanguage_65
+  0x0007a514  cairo_image_surface_create
+  0x0007a518  strcpy
+  0x0007a51c  soup_form_decode
+  0x0007a520  cJSON_AddNumberToObject
+  0x0007a524  g_option_context_add_group
+  0x0007a528  g_regex_unref
+  0x0007a52c  soup_server_pause_message
+  0x0007a530  register_printf_specifier
+  0x0007a534  win_mgr_utils_add_is_wisper_touch_supported
+  0x0007a538  g_object_get_data
+  0x0007a53c  atoi
+  0x0007a540  pango_font_map_load_font
+  0x0007a544  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6appendEPKc
+  0x0007a548  __cxa_call_unexpected
+  0x0007a54c  webkit_decode_bitmap_image_with_id
+  0x0007a550  _ZNK7WebCore8Document10renderViewEv
+  0x0007a554  soup_message_set_status
+  0x0007a558  webkit_web_view_set_full_content_zoom
+  0x0007a55c  JSValueToStringCopy
+  0x0007a560  _ZN7WebCore11FrameLoader18postLayoutCompleteEv
+  0x0007a564  jxr_set_container_parameters
+  0x0007a568  LZ4_compressBound
+  0x0007a56c  g_object_ref_sink
+  0x0007a570  gdk_screen_get_height
+  0x0007a574  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE14_M_replace_auxEjjjc
+  0x0007a578  g_ptr_array_new_with_free_func
+  0x0007a57c  g_key_file_load_from_file
+  0x0007a580  _ZN7WebCore8Document12updateLayoutEv
+  0x0007a584  _ZN7WebCore7Element12setAttributeERKNS_13QualifiedNameERKN3WTF12AtomicStringE
+  0x0007a588  gdk_pixbuf_get_height
+  0x0007a58c  cJSON_GetStringItem
+  0x0007a590  _ZN6WebKit4coreEP15_WebKitWebFrame
+  0x0007a594  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_createERjj
+  0x0007a598  _ZNK7WebCore9FrameView13layoutPendingEv
+  0x0007a59c  malloc
+  0x0007a5a0  _ZN7WebCore9FrameView6layoutEb
+  0x0007a5a4  JSValueToNumber
+  0x0007a5a8  _ZN3WTF10StringImplD1Ev
+  0x0007a5ac  cJSON_Print
+  0x0007a5b0  g_string_insert
+  0x0007a5b4  g_regex_replace_literal
+  0x0007a5b8  g_ascii_tolower
+  0x0007a5bc  cairo_image_surface_get_height
+  0x0007a5c0  soup_uri_new
+  0x0007a5c4  g_string_append_uri_escaped
+  0x0007a5c8  _ZNK7WebCore4Node20traversePreviousNodeEPKS0_
+  0x0007a5cc  webkit_web_view_set_scroll_position
+  0x0007a5d0  _ZNK7WebCore7Element12getAttributeERKN3WTF6StringE
+  0x0007a5d4  record_device_metric
+  0x0007a5d8  cairo_surface_destroy
+  0x0007a5dc  _ZNSt14basic_ifstreamIcSt11char_traitsIcEE4openEPKcSt13_Ios_Openmode
+  0x0007a5e0  strdup
+  0x0007a5e4  _ZN24DumpRenderTreeSupportGtk14dumpRenderTreeEP15_WebKitWebFrame
+  0x0007a5e8  strlen
+  0x0007a5ec  webkit_dom_node_get_previous_sibling
+  0x0007a5f0  ceil
+  0x0007a5f4  __cxa_end_catch
+  0x0007a5f8  gtk_container_get_type
+  0x0007a5fc  lroundf
+  0x0007a600  webkit_web_view_load_request
+  0x0007a604  _ZNSt6localeC1Ev
+  0x0007a608  g_regex_match_full
+  0x0007a60c  getpid
+  0x0007a610  g_string_chunk_free
+  0x0007a614  JSObjectMakeFunctionWithCallback
+  0x0007a618  g_string_sized_new
+  0x0007a61c  _ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_i
+  0x0007a620  __aeabi_atexit
+  0x0007a624  g_list_append
+  0x0007a628  _ZN7WebCore15GraphicsContext7restoreEv
+  0x0007a62c  jxr_set_LEVEL_IDC
+  0x0007a630  _ZN7WebCore8Document16nodeWithAbsIndexEi
+  0x0007a634  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv
+  0x0007a638  _ZN7WebCore11HTMLElement12setInnerHTMLERKN3WTF6StringERi
+  0x0007a63c  __cxa_rethrow
+  0x0007a640  g_list_free_full
+  0x0007a644  utext_openUChars_65
+  0x0007a648  _Z28f_get_iso639_language_stringtRm
+  0x0007a64c  g_str_has_prefix
+  0x0007a650  soup_session_send_message
+  0x0007a654  __cxa_throw_bad_array_new_length
+  0x0007a658  gtk_init_check
+  0x0007a65c  gdk_pixbuf_loader_close
+  0x0007a660  _ZN8Mobi8SDK18BookManagerFactory22getBookSecurityManagerERNS_10ManagedPtrINS_20IBookSecurityManagerEEE
+  0x0007a664  __aeabi_idiv
+  0x0007a668  _ZNK7WebCore12RenderObject14nextInPreOrderEPS0_
+  0x0007a66c  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEC1EPKcRKS3_
+  0x0007a670  round
+  0x0007a674  g_thread_create_full
+  0x0007a678  _ZNSt13basic_filebufIcSt11char_traitsIcEEC1Ev
+  0x0007a67c  cairo_surface_write_to_png_stream
+  0x0007a680  g_string_new_len
+  0x0007a684  cJSON_GetIntItem
+  0x0007a688  _ZN7WebCore8Settings13setReaderModeEb
+  0x0007a68c  win_mgr_utils_add_whole_screen_app
+  0x0007a690  _ZNK7WebCore15GraphicsContext6getCTMEv
+  0x0007a694  g_markup_parse_context_parse
+  0x0007a698  webkit_dom_node_insert_before
+  0x0007a69c  g_strcmp0
+  0x0007a6a0  pango_ot_info_find_script
+  0x0007a6a4  win_mgr_utils_set_draw_mode
+  0x0007a6a8  webkit_web_view_set_zoom_level
+  0x0007a6ac  _ZN3WTF5equalEPKNS_10StringImplES2_
+  0x0007a6b0  _ZNK7WebCore12RenderObject15containingBlockEv
+  0x0007a6b4  g_file_get_contents
+  0x0007a6b8  sprintf
+  0x0007a6bc  snprintf
+  0x0007a6c0  _ZSt28_Rb_tree_rebalance_for_erasePSt18_Rb_tree_node_baseRS_
+  0x0007a6c4  _ZN3WTF12AtomicString3addEPKc
+  0x0007a6c8  webkit_dom_range_set_start
+  0x0007a6cc  soup_uri_to_string
+  0x0007a6d0  _ZN3WTF6StringC1EPKcj
+  0x0007a6d4  _setjmp
+  0x0007a6d8  fflush
+  0x0007a6dc  gdk_region_get_rectangles
+  0x0007a6e0  webkit_dom_document_evaluate
+  0x0007a6e4  soup_message_headers_append
+  0x0007a6e8  jxr_set_PROFILE_IDC
+  0x0007a6ec  g_list_remove
+  0x0007a6f0  _ZN7WebCore15GraphicsContext14setStrokeColorERKNS_5ColorENS_10ColorSpaceE
+  0x0007a6f4  _ZN7WebCore16FontPlatformDataD1Ev
+  0x0007a6f8  _ZN7WebCore23WebKitExtensionRegistry7ReleaseEv
+  0x0007a6fc  g_static_mutex_get_mutex_impl
+  0x0007a700  _ZN7WebCore9FrameView17setScrollPositionERKNS_8IntPointE
+  0x0007a704  webkit_dom_range_set_end
+  0x0007a708  webkit_set_image_decoder_grayscale_mode
+  0x0007a70c  _ZN7WebCore15AffineTransformC1Ev
+  0x0007a710  get_lab126_session_token
+  0x0007a714  pango_font_map_create_context
+  0x0007a718  setlocale
+  0x0007a71c  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_replaceEjjPKcj
+  0x0007a720  _ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7compareEPKc
+  0x0007a724  png_set_IHDR
+  0x0007a728  _ZNSt13basic_filebufIcSt11char_traitsIcEED1Ev
+  0x0007a72c  lab126_daemon_checksingleton
+  0x0007a730  webkit_dom_node_get_text_content
+  0x0007a734  webkit_web_view_execute_script
+  0x0007a738  webkit_web_view_execute_script_return_str
+  0x0007a73c  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcj
+  0x0007a740  _ZN7WebCore8Document12nodeAbsIndexEPNS_4NodeE
+  0x0007a744  cJSON_AddItemToObject
+  0x0007a748  _ZN3WTF12AtomicString11addSlowCaseEPNS_10StringImplE
+  0x0007a74c  _ZN7WebCore12RenderObject7repaintEb
+  0x0007a750  u_isdigit_65
+  0x0007a754  strcmp
+  0x0007a758  _ZN6icu_6513BreakIterator18createWordInstanceERKNS_6LocaleER10UErrorCode
+  0x0007a75c  win_mgr_utils_add_orientation
+  0x0007a760  jpeg_CreateCompress
+  0x0007a764  jpeg_set_quality
+  0x0007a768  jpeg_std_error
+  0x0007a76c  atof
+  0x0007a770  png_set_longjmp_fn
+  0x0007a774  _ZNSi5seekgExSt12_Ios_Seekdir
+  0x0007a778  memcmp
+  0x0007a77c  _ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE4findEcj
+  0x0007a780  jpeg_set_defaults
+  0x0007a784  g_key_file_get_double
+  0x0007a788  LipcSetStringProperty
+  0x0007a78c  __cxa_pure_virtual
+  0x0007a790  u_cleanup_65
+  0x0007a794  g_string_chunk_new
+  0x0007a798  _ZN7WebCore13StyledElement18getInlineStyleDeclEv
+  0x0007a79c  _ZNK7WebCore14SimpleFontData22platformBoundsForGlyphEt
+  0x0007a7a0  gtk_widget_show_all
+  0x0007a7a4  jxrc_image_band_presence
+  0x0007a7a8  soup_message_body_complete
+  0x0007a7ac  memset
+  0x0007a7b0  webkit_web_frame_is_loading
+  0x0007a7b4  jxr_create_container
+  0x0007a7b8  jpeg_start_compress
+  0x0007a7bc  webkit_web_view_load_string
+  0x0007a7c0  u_ispunct_65
+  0x0007a7c4  g_string_insert_c
+  0x0007a7c8  _ZNK7WebCore4Node23isBlockFlowOrBlockTableEv
+  0x0007a7cc  g_hash_table_insert
+  0x0007a7d0  webkit_dom_node_get_last_child
+  0x0007a7d4  _ZNK7WebCore11HTMLElement9outerHTMLEv
+  0x0007a7d8  _ZNK7WebCore9InlineBox13nextLeafChildEv
+  0x0007a7dc  cairo_get_font_matrix
+  0x0007a7e0  soup_uri_get_path
+  0x0007a7e4  webkit_dom_node_get_type
+  0x0007a7e8  cairo_surface_flush
+  0x0007a7ec  __dynamic_cast
+  0x0007a7f0  getenv
+  0x0007a7f4  webkit_web_frame_get_type
+  0x0007a7f8  g_timeout_add
+  0x0007a7fc  strncasecmp
+  0x0007a800  _ZNK7WebCore15AffineTransform8mapPointERKNS_10FloatPointE
+  0x0007a804  _ZN24DumpRenderTreeSupportGtk26gcCollectJavascriptObjectsEv
+  0x0007a808  _ZSt18_Rb_tree_incrementPSt18_Rb_tree_node_base
+  0x0007a80c  __cxa_end_cleanup
+  0x0007a810  _ZNK7WebCore11RenderLayer14calculateRectsEPKS0_RKNS_7IntRectERS3_S6_S6_S6_b
+  0x0007a814  cJSON_CreateString
+  0x0007a818  webkit_dom_range_select_node
+  0x0007a81c  webkit_dom_node_get_next_sibling
+  0x0007a820  cairo_matrix_translate
+  0x0007a824  png_write_end
+  0x0007a828  g_list_length
+  0x0007a82c  ceilf
+  0x0007a830  _ZNSt8ios_baseC2Ev
+  0x0007a834  webkit_network_request_set_uri
+  0x0007a838  g_list_first
+  0x0007a83c  _ZNSt6localeD1Ev
+  0x0007a840  g_utf8_get_char
+  0x0007a844  jxr_get_user_data
+  0x0007a848  cJSON_CreateStringMode
+  0x0007a84c  pango_ot_info_find_feature
+  0x0007a850  webkit_dom_range_delete_contents
+  0x0007a854  _ZN7WebCore15GraphicsContext18setStrokeThicknessEf
+  0x0007a858  _ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_
+  0x0007a85c  _ZNSt8ios_base4InitC1Ev
+  0x0007a860  g_object_unref
+  0x0007a864  _ZNSt7__cxx1115basic_stringbufIcSt11char_traitsIcESaIcEE3strERKNS_12basic_stringIcS2_S3_EE
+  0x0007a868  g_hash_table_lookup
+  0x0007a86c  g_type_check_instance_is_a
+  0x0007a870  gtk_events_pending
+  0x0007a874  gtk_window_new
+  0x0007a878  jpeg_CreateDecompress
+  0x0007a87c  _ZNSt9basic_iosIcSt11char_traitsIcEED2Ev
+  0x0007a880  gdk_pixbuf_loader_new
+  0x0007a884  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE7_S_copyEPcPKcj
+  0x0007a888  _ZNSolsEPFRSoS_E
+  0x0007a88c  fread
+  0x0007a890  g_signal_emit_by_name
+  0x0007a894  webkit_web_view_get_type
+  0x0007a898  soup_server_get_listener
+  0x0007a89c  g_base64_decode
+  0x0007a8a0  pango_font_description_free
+  0x0007a8a4  abort
+  0x0007a8a8  webkit_web_view_execute_script_return_int
+  0x0007a8ac  jxr_set_user_data
+  0x0007a8b0  JSStringGetUTF8CString
+  0x0007a8b4  gtk_window_set_default_size
+  0x0007a8b8  cairo_glyph_extents
+  0x0007a8bc  gtk_widget_set_app_paintable
+  0x0007a8c0  cJSON_GetArraySize
+  0x0007a8c4  gdk_region_destroy
+  0x0007a8c8  soup_message_set_response
+  0x0007a8cc  webkit_web_view_get_uri
+  0x0007a8d0  png_create_info_struct
+  0x0007a8d4  jxr_destroy
+  0x0007a8d8  JSContextGetGlobalObject
+  0x0007a8dc  _ZN7WebCore16ScriptController13executeScriptERKN3WTF6StringEb
+  0x0007a8e0  g_uri_escape_string
+  0x0007a8e4  _ZN8Mobi8SDK18BookManagerFactory14getBookManagerERNS_10ManagedPtrINS_12IBookManagerEEEPKh
+  0x0007a8e8  _ZNK7WebCore5Frame15contentRendererEv
+  0x0007a8ec  win_mgr_utils_to_string
+  0x0007a8f0  _ZN7WebCore13WidthIteratorC1EPKNS_4FontERKNS_7TextRunEPN3WTF7HashSetIPKNS_14SimpleFontDataENS7_7PtrHashISB_EENS7_10HashTraitsISB_EEEEbb
+  0x0007a8f4  jxrc_image_width
+  0x0007a8f8  g_regex_match
+  0x0007a8fc  _ZSt29_Rb_tree_insert_and_rebalancebPSt18_Rb_tree_node_baseS0_RS_
+  0x0007a900  gtk_widget_queue_draw
+  0x0007a904  _ZNK7WebCore11HTMLElement9innerHTMLEv
+  0x0007a908  gdk_screen_get_default
+  0x0007a90c  _ZN7WebCore8Document4headEv
+  0x0007a910  cairo_scaled_font_text_extents
+  0x0007a914  exit
+  0x0007a918  _ZN7WebCore15GraphicsContext4saveEv
+  0x0007a91c  longjmp
+  0x0007a920  g_hash_table_iter_next
+  0x0007a924  soup_session_sync_new_with_options
+  0x0007a928  u_errorName_65
+  0x0007a92c  cJSON_CreateArray
+  0x0007a930  getpwnam
+  0x0007a934  webkit_set_kindle_resource_guid
+  0x0007a938  _ZN7WebCore12RenderObject24setLayerNeedsFullRepaintEv
+  0x0007a93c  webkit_dom_element_get_type
+  0x0007a940  cJSON_AddItemToArray
+  0x0007a944  gdk_region_subtract
+  0x0007a948  jxr_create_input
+  0x0007a94c  _ZN7WebCore16FontPlatformDataC1ERKS0_
+  0x0007a950  soup_message_body_truncate
+  0x0007a954  gdk_screen_get_resolution
+  0x0007a958  LipcClose
+  0x0007a95c  utext_close_65
+  0x0007a960  gdk_rectangle_intersect
+  0x0007a964  gtk_get_option_group
+  0x0007a968  jxrc_image_pixelformat
+  0x0007a96c  FcFreeTypeCharIndex
+  0x0007a970  g_intern_string
+  0x0007a974  cairo_set_font_matrix
+  0x0007a978  _ZNK3WTF6String4utf8Eb
+  0x0007a97c  g_strdup
+  0x0007a980  g_compute_checksum_for_string
+  0x0007a984  g_memdup
+  0x0007a988  __aeabi_uidivmod
+  0x0007a98c  _ZN7WebCore15GraphicsContext14setStrokeStyleENS_11StrokeStyleE
+  0x0007a990  _ZN7WebCore11RenderStyleD1Ev
+  0x0007a994  gtk_container_add
+  0x0007a998  strrchr
+  0x0007a99c  webkit_web_view_render_to_cairo_surface
+  0x0007a9a0  g_timeout_add_full
+  0x0007a9a4  _ZN3WTF6StringC1EPKDsj
+  0x0007a9a8  g_timer_destroy
+  0x0007a9ac  setsockopt
+  0x0007a9b0  gdk_pixbuf_new_from_data
+  0x0007a9b4  g_key_file_new
+  0x0007a9b8  g_object_set
+  0x0007a9bc  webkit_web_frame_get_global_context
+  0x0007a9c0  webkit_set_kindle_resource_base_uri
+  0x0007a9c4  _ZNSi4readEPci
+  0x0007a9c8  g_random_int_range
+  0x0007a9cc  _ZNK7WebCore7Element18createAttributeMapEv
+  0x0007a9d0  _ZNK7WebCore14SimpleFontData21platformWidthForGlyphEt
+  0x0007a9d4  soup_server_add_handler
+  0x0007a9d8  soup_server_quit
+  0x0007a9dc  gtk_window_get_type
+  0x0007a9e0  strtok
+  0x0007a9e4  pango_ft2_font_map_new
+  0x0007a9e8  g_malloc
+  0x0007a9ec  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9push_backEc
+  0x0007a9f0  u_isUWhiteSpace_65
+  0x0007a9f4  g_string_chunk_clear
+  0x0007a9f8  usleep
+  0x0007a9fc  jpeg_read_header
+  0x0007aa00  gdk_screen_get_width
+  0x0007aa04  fopen
+  0x0007aa08  _ZN7WebCore11RenderLayer20updateNormalFlowListEv
+  0x0007aa0c  g_strlcpy
+  0x0007aa10  webkit_web_view_set_parser_start_count
+  0x0007aa14  gtk_widget_get_type
+  0x0007aa18  webkit_web_view_get_load_status
+  0x0007aa1c  cairo_image_surface_get_stride
+  0x0007aa20  g_key_file_has_key
+  0x0007aa24  webkit_get_default_session
+  0x0007aa28  g_base64_encode
+  0x0007aa2c  cairo_set_scaled_font
+  0x0007aa30  _ZNK7WebCore9InlineBox16nextOnLineExistsEv
+  0x0007aa34  g_regex_replace
+  0x0007aa38  gdk_screen_get_system_visual
+  0x0007aa3c  __libc_start_main
+  0x0007aa40  g_strfreev
+  0x0007aa44  png_write_info
+  0x0007aa48  fputs
+  0x0007aa4c  g_utf8_validate
+  0x0007aa50  LipcOpen
+  0x0007aa54  gtk_widget_set_size_request
+  0x0007aa58  g_thread_join
+  0x0007aa5c  webkit_web_view_get_contents_width
+  0x0007aa60  malloc_trim
+  0x0007aa64  cairo_surface_set_user_data
+  0x0007aa68  jpeg_finish_decompress
+  0x0007aa6c  webkit_web_view_set_page_width
+  0x0007aa80  _ZN7WebCore5Frame8languageE
+  0x0007aa88  _SOUP_METHOD_GET
+  0x0007aa8c  _ZN7WebCore5Frame13isFixedLayoutE
+  0x0007aa90  _ZN7WebCore9HTMLNames8hrefAttrE
+  0x0007aa94  _Z21_printf_arg_info_sizePK11printf_infojPiS2_
+  0x0007aaa0  g_free
+  0x0007aaa8  _ZTVNSt7__cxx1115basic_stringbufIcSt11char_traitsIcESaIcEEE
+  0x0007aab4  _ZN7WebCore7anyNameE
+  0x0007aab8  __gmon_start__
+  0x0007aac0  _ZSt4cout
+  0x0007aac4  g_str_equal
+  0x0007aad0  _Z17_printf_obfuscateP8_IO_FILEPK11printf_infoPKPKv
+  0x0007aad4  _ZTVSt14basic_ifstreamIcSt11char_traitsIcEE
+  0x0007aad8  g_direct_hash
+  0x0007aadc  _Z25_printf_partial_obfuscateP8_IO_FILEPK11printf_infoPKPKv
+  0x0007aae4  _ZN7WebCore5Frame12isReaderModeE
+  0x0007aae8  g_str_hash
+  0x0007aaf0  _ZNSt8ios_base4InitD1Ev
+  0x0007aaf8  _ZTVNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEE
+  0x0007ab0c  g_direct_equal
+  0x0007ab18  _ZN7WebCore5Frame15languageOptionsE
+  0x0007ab1c  _ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEED1Ev
+  0x0007ab24  _ZN7WebCore9HTMLNames7srcAttrE
+  0x0007ab2c  g_lab126_log_mask
+  0x0007ab34  _ZN7WebCore5Frame15lineHeightLevelE
+  0x0007ab40  _ZTVSt15basic_streambufIcSt11char_traitsIcEE
+  0x0007ab44  _ZN7WebCore9HTMLNames6idAttrE
+  0x0007ab50  __stack_chk_guard
+  0x0007ab54  _ZTTNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEE
+  0x0007ab5c  _ZTTSt14basic_ifstreamIcSt11char_traitsIcEE
+  0x0007ab64  _ZTVSt9basic_iosIcSt11char_traitsIcEE
+  0x0007ab6c  _ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_
+  0x0007ab78  stderr
+  0x0007ab8c  _ZN3WTF8nullAtomE
+  0x0007ab90  longjmp
+  0x0007ab94  jpeg_resync_to_restart
+  0x0007ab98  g_utf8_skip
+  0x0007aba8  g_ascii_table
+Total GOT entries: 706
+
+=== SVG-RELATED SYMBOLS ===
+  0x000634eb  s_image/svg+xml_000634eb  [Label]
+  0x0006596e  s_</svg:svg>_0006596e  [Label]
+  0x00065979  s_</svg:g>_00065979  [Label]
+  0x00065983  s_<svg:g_id="webReader_svgBox">_00065983  [Label]
+  0x000659a2  s_</svg>_000659a2  [Label]
+  0x000659af  s_<g_id="webReader_svgBox">_000659af  [Label]
+  0x00071165  s_SVG_Image_Resource._Extracted_ac_00071165  [Label]
+  0x00071b21  s_var_fitZoom_=_1.0;_var_svgZoom_=_00071b21  [Label]
+SVG symbols: 8
+
+=== JS/JSC-RELATED SYMBOLS ===
+  0xEXTERNAL:000000cd  JSValueMakeUndefined  [Function]
+  0xEXTERNAL:000000ce  JSValueToStringCopy  [Function]
+  0xEXTERNAL:000000dd  JSValueToNumber  [Function]
+  0xEXTERNAL:00000184  JSContextGetGlobalObject  [Function]
+  0x00032b48  JSValueMakeUndefined  [Function]
+  0x000330ac  JSValueToStringCopy  [Function]
+  0x00033188  JSValueToNumber  [Function]
+  0x00033b5c  JSContextGetGlobalObject  [Function]
+  0x0004063c  WebReaderJsUtils_execJScript  [Function]
+  0x0004063c  _Z28WebReaderJsUtils_execJScriptP14_WebKitWebViewPKcS2_i  [Label]
+  0x00040640  WebReaderJsUtils_execJScript_retStr  [Function]
+  0x00040640  _Z35WebReaderJsUtils_execJScript_retStrP14_WebKitWebViewPKcS2_i  [Label]
+  0x00040644  WebReaderJsUtils_execJScript_retInt  [Function]
+  0x00040644  _Z35WebReaderJsUtils_execJScript_retIntP14_WebKitWebViewPKcPiS2_i  [Label]
+  0x00057424  jsCallBack_FrameInfo  [Function]
+  0x00057424  _Z20jsCallBack_FrameInfoPK15OpaqueJSContextP13OpaqueJSValueS3_jPKPKS2_PS5_  [Label]
+  0x00057425  jsCallBack_FrameInfo+1  [Label]
+  0x0006f8ad  s_jsCallBack_FrameInfo_0006f8ad  [Label]
+  0x000715eb  s_jsCallBack_PositionInfo_000715eb  [Label]
+  0x0007317c  s_jsCallBack_Exit_0007317c  [Label]
+  0x0007a398  PTR_JSValueMakeUndefined_0007a398  [Label]
+  0x0007a55c  PTR_JSValueToStringCopy_0007a55c  [Label]
+  0x0007a5a4  PTR_JSValueToNumber_0007a5a4  [Label]
+  0x0007a8d8  PTR_JSContextGetGlobalObject_0007a8d8  [Label]
+  0x0007c3a8  JSValueMakeUndefined  [Function]
+  0x0007c3ac  JSValueToStringCopy  [Function]
+  0x0007c3e8  JSValueToNumber  [Function]
+  0x0007c684  JSContextGetGlobalObject  [Function]
+JS symbols: 28
+
+=== DOM MANIPULATION SYMBOLS ===
+  0x00069023  s_var_e_=_document.getElementById(_00069023  [Label]
+  0x00069221  s_var_e_=_document.getElementById(_00069221  [Label]
+  0x0007124a  s_document.getElementById('%s').co_0007124a  [Label]
+DOM symbols: 3
+
+=== KEY EXPLOITATION TARGETS ===
+  GOT 0x0007a0ac → g_string_free
+  GOT 0x0007a1a0 → g_signal_connect_data
+  GOT 0x0007a1c8 → g_free
+  GOT 0x0007a518 → strcpy
+  GOT 0x0007a53c → atoi
+  GOT 0x0007a5e8 → strlen
+  GOT 0x0007a69c → g_strcmp0
+  GOT 0x0007a734 → webkit_web_view_execute_script
+  GOT 0x0007a738 → webkit_web_view_execute_script_return_str
+  GOT 0x0007a754 → strcmp
+  GOT 0x0007a7bc → webkit_web_view_load_string
+  GOT 0x0007a890 → g_signal_emit_by_name
+  GOT 0x0007a8a8 → webkit_web_view_execute_script_return_int
+  GOT 0x0007aa38 → gdk_screen_get_system_visual
+  GOT 0x0007aaa0 → g_free
+
+=== CALLERS OF webkit_web_view_execute_script ===
+
+=== INTERESTING STRING REFERENCES ===
+  "sandbox" at 0x000733f6 (referenced: no)
+  "allow-same-origin" at 0x000733ff (referenced: no)
+  "iframe" at 0x00073384 (referenced: no)
+  "iframe" at 0x00073414 (referenced: no)
+  "contentFrame" at 0x00071bce (referenced: no)
+  "contentFrame" at 0x0007339f (referenced: no)
+  "webReaderViewer" at 0x00071bbe (referenced: no)
+  "webReaderViewer" at 0x0007338f (referenced: no)
+  "file://" at 0x00063705 (referenced: YES)
+    ← 0x0005551e (openBook)
+    ← 0x0005553c (openBook)
+    ← 0x00038806 (openBook)
+    ← 0x00038824 (openBook)
+  "/mnt/us" at 0x0006694b (referenced: YES)
+    ← 0x0005e9b4 (webReaderViewOpen)
+    ← 0x00034344 (main)
+  "/mnt/us" at 0x0007434f (referenced: YES)
+    ← 0x0005fb02 (readCache)
+    ← 0x0005fb30 (readCache)
+    ← 0x0005f808 (saveCache)
+    ← 0x0005f814 (saveCache)
+    ← 0x0005f820 (saveCache)
+    ← 0x0005f948 (saveCache)
+  "text/html" at 0x00065ec3 (referenced: YES)
+    ← 0x0005b9ba (fixedHandlerFunc)
+    ← 0x0005ba62 (fixedHandlerFunc)
+    ← 0x0003e5c6 (constructBookClosedMessage)
+    ← 0x0004021e (FUN_00040188)
+    ← 0x000402ac (FUN_00040188)
+  "text/html" at 0x0006f993 (referenced: no)
+  "text/html" at 0x00071303 (referenced: YES)
+    ← 0x0005aa92 (fixedResourceHandlerFunc)
+  "image/svg" at 0x000634eb (referenced: YES)
+    ← 0x0005abf6 (fixedResourceHandlerFunc)
+    ← 0x00037d50 (openViewer)
+    ← 0x0003dcf8 (FUN_0003daf8)
+  "image/svg" at 0x000739f3 (referenced: no)
+  ".azw" at 0x000636ff (referenced: YES)
+    ← 0x00038888 (openBook)
+  ".mobi" at 0x000636f4 (referenced: YES)
+    ← 0x000387de (openBook)
+
+=== TOP 50 LARGEST FUNCTIONS ===
+  0x0003e5e8    4388 bytes  FUN_0003e5e8
+  0x00059824    3642 bytes  fixedPageHandlerFunc
+  0x00049dcc    2868 bytes  generatePaginationInfoByByteLocation
+  0x0005af80    2556 bytes  fixedHandlerFunc
+  0x00058e08    2340 bytes  sendImageForPage
+  0x0005e8e8    2192 bytes  webReaderViewOpen
+  0x00039020    2140 bytes  getElementsForPageDo
+  0x000554d8    1846 bytes  openBook
+  0x0003d280    1844 bytes  FUN_0003d280
+  0x000341ac    1718 bytes  main
+  0x00038768    1582 bytes  openBook
+  0x000455a4    1554 bytes  fragLoader_getAssembleHTML
+  0x0005a99c    1270 bytes  fixedResourceHandlerFunc
+  0x00053638    1118 bytes  preparePostPanImage
+  0x0003ba88    1088 bytes  before_draw_cb
+  0x00045d7c    1072 bytes  fragLoader_insertFrag
+  0x0003daf8     956 bytes  FUN_0003daf8
+  0x000509d0     946 bytes  writeObject
+  0x0005fad0     922 bytes  readCache
+  0x00039b00     918 bytes  registerUserFontsOnDemand
+  0x0003a908     918 bytes  handleLastExposeEvent
+  0x000469fc     870 bytes  fragLoader_keepMovingWindow
+  0x0004ffd8     860 bytes  writeImage
+  0x000560dc     850 bytes  packPanelInfo
+  0x0003a070     818 bytes  moveTable
+  0x000498a4     802 bytes  findPaginationPoint
+  0x0004ee3c     800 bytes  checkForActiveRegion
+  0x00044830     794 bytes  webReaderImageUtility_SharpenOptimized
+  0x0005c380     788 bytes  loadActiveRegions
+  0x00057798     754 bytes  FUN_00057798
+  0x0005bc88     750 bytes  toggle
+  0x00044500     702 bytes  webReaderImageUtility_Sharpen
+  0x00053c58     702 bytes  packLinkInfo
+  0x0003fd64     700 bytes  webReaderHttpd_create
+  0x0005f75c     698 bytes  saveCache
+  0x00040188     690 bytes  FUN_00040188
+  0x00057424     678 bytes  jsCallBack_FrameInfo
+  0x0004b8f8     670 bytes  RenderImageDecorationProcess
+  0x0003a4a0     632 bytes  get_frame_elements
+  0x0005704c     628 bytes  gotoPanelAtLocation
+  0x0004c5c4     608 bytes  SimpleFontDataProcess
+  0x00046744     606 bytes  fragLoader_keepMovingWindowBasedOnYOffset
+  0x00036f1c     596 bytes  generateImageViewerScript
+  0x000564cc     592 bytes  getPageInfo
+  0x0004f710     580 bytes  writeTextLineWords
+  0x0004eaa0     578 bytes  createTextElement
+  0x0003e204     572 bytes  FUN_0003e204
+  0x0005c940     536 bytes  FUN_0005c940
+  0x000568f0     530 bytes  turnPage
+  0x00036644     522 bytes  createElement
+
+=== IMPORTED FUNCTIONS SUMMARY ===
+Total imported functions: 676
+  <EXTERNAL>: 676 functions
+
+=== CALLERS OF g_strcmp0 (PRIMARY GOT OVERWRITE TARGET) ===
+Total xrefs to g_strcmp0: 0
+
+=== ANALYSIS COMPLETE ===
